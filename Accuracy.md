@@ -17,4 +17,4 @@
 [Mooneye Test Suite](https://github.com/Gekkio/mooneye-test-suite)
 | Tests    | Result |
 | -------- | ------- |
-| acceptance | ❌ [36/66](https://github.com/michaelxmroz/YAGE/issues/31) |
+| acceptance | ❌ [59/66](https://github.com/michaelxmroz/YAGE/issues/31) |
